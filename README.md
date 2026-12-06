@@ -1,7 +1,6 @@
 # Stock-data-project ETL
 
 ## Overview
-For my third ETL project I wanted to create something that has a bit more utility and would be able to be automated outside of my personal computer. 
 This script extracts data from the free Alphavantage api every week. It transforms the data into a consistent format and loads it into a new or existing database
 located in the file tree. 
 
