@@ -1,7 +1,7 @@
 # Stock-data-project ETL
 
 ## Overview
-This script extracts data from the free Alphavantage api every week. It transforms the data into a consistent format and loads it into a new or existing database
+This script extracts data from the free Alpha Vantage api every week. It transforms the data into a consistent format and loads it into a new or existing database
 located in the file tree. 
 
 The execution and scheduling is automated with Apache Airflow and containerized with Docker. See attached pictures below for the process in Airflow and Docker.
